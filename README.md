@@ -1,4 +1,4 @@
-# Hi, I'm Ammar Gamal 👋
+# Hi, I'm Ammar Gamal 
 
 **Software Engineer — Backend & AI Systems** based in Alexandria, Egypt.
 I build Python backends, AI-powered automation pipelines, and offline-first web & mobile applications.
