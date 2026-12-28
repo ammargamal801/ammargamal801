@@ -1,23 +1,16 @@
-# Hi, I'm Ammar Gamal 
+### Ammar Gamal
 
-**Software Engineer — Backend & AI Systems** based in Alexandria, Egypt.
-I build Python backends, AI-powered automation pipelines, and offline-first web & mobile applications.
+Software engineer in Alexandria, Egypt. I build Python backends, geospatial & vector-search pipelines, and offline-first web/mobile tools — mostly with `Python`, `FastAPI`, `PostgreSQL/PostGIS`, `Qdrant`, and `Docker`.
 
-### Tech Stack
-- **Backend & Data:** Python, FastAPI, PostgreSQL, PostGIS, Qdrant, Elasticsearch, Supabase, SQLite
-- **Frontend & Mobile:** JavaScript, React, Vite, Flutter, Progressive Web Apps (PWAs)
-- **AI & Computer Vision:** LLM/Agentic Workflows, YOLO11, TensorFlow Lite (TFLite)
-- **Infrastructure & Tools:** Docker, Git, GitHub, Linux/WSL, Cloudflare Pages
+- **Now:** Building **NEXUS**, a backend platform that parses engineering blueprints and automates SIRA security compliance checks (remote, Australia-based client).
+- **Education:** Senior-year Software Engineering student at Borg Al-Arab Technological University (expected 2027).
 
-### Featured Projects
-- **[H.M.S — Help Me See](https://github.com/ammargamal801/HMS---Help-Me-See-)** — AI-powered assistive vision system (YOLO11, TFLite, Android, audio guidance) for visually impaired users (*Senior Graduation Project · Team Lead*).
-- **[Fekka (فكّة)](https://github.com/ammargamal801/fekka)** ([Live PWA](https://ammargamal801.github.io/fekka/)) — Offline-first personal finance PWA and desktop companion with optional Google Drive sync, privacy display lock, expense splitting, and net-worth tracking.
-- **[IT Masterclass](https://it-masterclass.pages.dev)** — Interactive bilingual (Arabic/English) study and exam-practice platform deployed on Cloudflare Pages.
+### Selected Work
 
-### Currently
-- Building **NEXUS**, an AI-powered backend platform for engineering blueprint analysis and SIRA security compliance automation *(remote, Australia-based client)*.
-- Senior-year Software Engineering student at Borg Al-Arab Technological University (BATU), expected 2027.
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[H.M.S — Help Me See](https://github.com/ammargamal801/HMS---Help-Me-See-)** | Real-time assistive vision & audio guidance for visually impaired users (Graduation Project · Team Lead). | `Python`, `YOLO11`, `TFLite`, `Android` |
+| **[Fekka (فكّة)](https://github.com/ammargamal801/fekka)** ([live](https://ammargamal801.github.io/fekka/)) | Offline-first personal finance PWA + local desktop server with privacy display lock & optional Drive sync. | `JavaScript`, `PWA`, `Python` |
+| **[IT Masterclass](https://it-masterclass.pages.dev)** | Bilingual (AR/EN) interactive study and exam-practice platform built for university IT peers. | `Web`, `Cloudflare Pages` |
 
-### Connect
-- LinkedIn: [linkedin.com/in/ammar-gamal-836b00343](https://www.linkedin.com/in/ammar-gamal-836b00343)
-- Email: `ammargamal57@gmail.com`
+[LinkedIn](https://www.linkedin.com/in/ammar-gamal-836b00343) · [IT Masterclass](https://it-masterclass.pages.dev) · [Email](mailto:ammargamal57@gmail.com)
